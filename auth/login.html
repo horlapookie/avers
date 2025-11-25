@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from avers.aaua.edu.ng/auth/login by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 14 Nov 2025 19:09:43 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Primary Meta Tags -->
+    <title>AVERS Auth - AAUA Student Results Portal</title>
+    <meta name="title" content="AVERS - AAUA Student Results Portal">
+    <meta name="description" content="AVERS provides students with seamless access to their academic results and performance insights.">
+    <meta name="keywords" content="AVERS, AAUA, online platform, academic results, student access, educational performance, results tracking, seamless access, student insights">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="../index.html">
+    <meta property="og:title" content="AVERS - AAUA Student Results Portal">
+    <meta property="og:description" content="AVERS provides students with seamless access to their academic results and performance insights.">
+    <meta property="og:image" content="../static/assets/images/graph.webp">
+    <!-- Twitter Meta Tags -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:site" content="@aauainfo">
+    <meta property="twitter:url" content="../index.html">
+    <meta property="twitter:title" content="AVERS - AAUA Student Results Portal">
+    <meta property="twitter:description" content="AVERS provides students with seamless access to their academic results and performance insights.">
+    <meta property="twitter:image" content="../static/assets/images/graph.webp">
+    <!-- Schema.org Meta Tags -->
+    <meta itemprop="name" content="AVERS - AAUA Student Results Portal">
+    <meta itemprop="description" content="AVERS provides students with seamless access to their academic results and performance insights.">
+    <meta itemprop="image" content="../static/assets/images/graph.webp">
+    <!-- App Icons -->
+    <link rel="shortcut icon" href="../static/assets/images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../static/assets/images/favicon.ico" type="image/x-icon">
+    <!-- Pace JS -->
+    <link rel="stylesheet" href="../static/assets/libs/pace/css/minimal.min.css">
+    <script data-pace-options='{ "ajax": {"trackMethods": ["GET", "POST", "PUT"]} }' src="../static/assets/libs/pace/js/pace.min.js"></script>
+    <!-- Stylesheet -->
+	<link rel="stylesheet" href="../static/assets/fonts/tabler-icons/tabler-icons.min.css">
+	<link rel="stylesheet" href="../static/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../static/assets/css/app.min.css">
+    <link rel="stylesheet" href="../static/assets/css/main.min.css">
+</head>
+<body class="account-page" data-barba="wrapper">
+    
+<!-- Main Wrapper -->
+<main data-barba="container" data-barba-namespace="login">
+    <section class="main-wrapper d-flex align-items-center min-vh-100">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-xl-5 col-md-6">
+                    <div class="auth-content mx-auto">
+                        <div class="text-center my-4 pt-3">
+                            <a href="login.html" class="auth-logo">
+                                <img src="../static/assets/images/logo.png" class="img-fluid" alt="Logo">
+                            </a>
+                        </div>
+                        <div class="card rounded-xl">
+                            <div class="card-header px-4">
+                                <div class=" my-1">
+                                    <h2 class="mb-2">Welcome Back!</h2>
+                                    <p class="mb-0">Please log in securely using your credentials.</p>
+                                </div>
+                            </div>
+                            <div class="card-body px-4">
+                                
+                                <div class="alert alert-danger alert-dismissible rounded fade show mt-1" role="alert">
+                                    <strong>Please Login Here</strong>
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close">
+                                        <span class="ti ti-x"></span>
+                                    </button>
+                                </div>
+                                
+                                <form method="POST" class="needs-validation loginForm" novalidate>
+                                    <input type="hidden" name="csrf_token" value="ImNzcmZfdG9rZW4i.aRd-cg.tLvuuGt0v8bL2NtNVX3VqkD6mGs">
+                                    <div class="mb-3">
+                                        <label for="validateID" class="form-label">Staff/Student ID</label>
+                                        <input type="text" name="validateID" class="form-control" placeholder="Enter your ID" pattern="^[a-zA-Z0-9]+$" maxlength="20" required>
+                                    </div>
+                                    <div class="mb-4">
+                                        <label for="validatePassword" class="form-label">Enter Password</label>
+                                        <div class="pass-group">
+                                            <input type="password" name="validatePassword" class="form-control pass-input" placeholder="Enter your password" minlength="4" required>
+                                            <span class="ti ti-eye-off toggle-password"></span>
+                                        </div>
+                                    </div>
+                                    <div class="text-center mb-4">
+                                        <a href="reset-password.html" class="link-primary">Forgot Password?</a>
+                                    </div>
+                                    <div class="mb-1">
+                                        <button type="submit" class="btn btn-primary rounded-xl w-100">Login</button>
+                                    </div>
+                                    <div class="login-or mb-1">
+                                        <span class="span-or">OR</span>
+                                    </div>
+                                    <div class="mb-3">
+                                        <a href="https://accounts.google.com/o/oauth2/v2/auth?response_type=code&amp;client_id=430943269737-9dlloskv1cvirbrj63oatmbks8o6r5lt.apps.googleusercontent.com&amp;redirect_uri=https%3A%2F%2Favers.aaua.edu.ng%2Fauth%2Foauth%2Fgoogle%2Fauthenticate&amp;scope=openid+email+profile&amp;state=zpSUU6zSPrQJNpyRCzP8PudXB8NsLj&amp;hd=aaua.edu.ng&amp;nonce=ckq9m1asg2ZrpAzZo9od" class="d-flex justify-content-center align-items-center btn btn-dark rounded-xl w-100">
+                                            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M24.02 12.2729C24.02 11.422 23.9436 10.6038 23.8018 9.81836H12.5V14.4602H18.9582C18.68 15.9602 17.8345 17.2311 16.5636 18.082V21.0929H20.4418C22.7109 19.0038 24.02 15.9274 24.02 12.2729Z" fill="#4285F4"/>
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12.5 23.9998C15.74 23.9998 18.4564 22.9252 20.4418 21.0925L16.5636 18.0816C15.4891 18.8016 14.1145 19.2271 12.5 19.2271C9.37455 19.2271 6.72909 17.1161 5.78546 14.2798H1.77637V17.3889C3.75091 21.3107 7.80909 23.9998 12.5 23.9998Z" fill="#34A853"/>
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M5.78545 14.2799C5.54545 13.5599 5.40909 12.7908 5.40909 11.9999C5.40909 11.209 5.54545 10.4399 5.78545 9.71993V6.61084H1.77636C0.963636 8.23084 0.5 10.0636 0.5 11.9999C0.5 13.9363 0.963636 15.769 1.77636 17.389L5.78545 14.2799Z" fill="#FBBC05"/>
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12.5 4.77273C14.2618 4.77273 15.8436 5.37818 17.0873 6.56727L20.5291 3.12545C18.4509 1.18909 15.7345 0 12.5 0C7.80909 0 3.75091 2.68909 1.77637 6.61091L5.78546 9.72C6.72909 6.88364 9.37455 4.77273 12.5 4.77273Z" fill="#EA4335"/>
+                                            </svg>
+                                            <span class="ms-3">Continue with SSO</span>
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="copyright py-4">
+                            <p class="text-center mb-0">&copy; <span id="year"></span> Adekunle Ajasin University, Akungba-Akoko.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- /Main Wrapper -->
+ 
+
+	<!-- JavaScript -->
+    <script src="../static/assets/js/jquery.min.js"></script>
+    <script src="../static/assets/js/bootstrap.bundle.min.js"></script>
+    
+    
+    <script src="../../cdn.jsdelivr.net/npm/%40barba/core%402.10.3/dist/barba.umd.min.js"></script>
+    <script src="../../cdn.jsdelivr.net/npm/gsap%403.12.5/dist/gsap.min.js"></script>
+	<script src="../static/assets/js/app.min.js"></script>
+    <script src="../static/assets/js/main.min.js"></script>
+    
+</body>
+
+<!-- Mirrored from avers.aaua.edu.ng/auth/login by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 14 Nov 2025 19:09:46 GMT -->
+</html>
